@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free CAT Preparation Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #F5F0E8;
+    --bg-card: #FDFAF5;
+    --bg-card-hover: #FFF8EE;
+    --ink: #1A1208;
+    --ink-2: #4A3F2F;
+    --ink-3: #8C7B62;
+    --accent: #C94F1E;
+    --accent-2: #E8813A;
+    --accent-light: #FAE8DC;
+    --gold: #A8872A;
+    --gold-light: #F5EDD3;
+    --teal: #1B7A68;
+    --teal-light: #D6F0EB;
+    --purple: #4E3B8C;
+    --purple-light: #EAE6F8;
+    --border: rgba(90,70,40,0.14);
+    --border-strong: rgba(90,70,40,0.28);
+    --radius: 14px;
+    --radius-sm: 8px;
+    --shadow: 0 1px 3px rgba(80,50,20,0.08), 0 4px 16px rgba(80,50,20,0.06);
+    --shadow-hover: 0 2px 6px rgba(80,50,20,0.10), 0 8px 28px rgba(80,50,20,0.10);
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    padding: 0;
+  }
+
+  /* Hero */
+  .hero {
+    background: var(--ink);
+    padding: 56px 40px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,79,30,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 10%;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(168,135,42,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 1.5px;
+    background: var(--accent-2);
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 300;
+    color: #F5F0E8;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent-2);
+  }
+  .hero-sub {
+    font-size: 15px;
+    color: rgba(245,240,232,0.55);
+    max-width: 480px;
+    line-height: 1.7;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 36px;
+    flex-wrap: wrap;
+  }
+  .stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .stat-num {
+    font-family: 'Fraunces', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #F5F0E8;
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 11px;
+    color: rgba(245,240,232,0.45);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .stat-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(245,240,232,0.12);
+    align-self: center;
+  }
+
+  /* Main layout */
+  .main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* Tab bar */
+  .tab-bar {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 32px;
+    background: rgba(90,70,40,0.07);
+    border-radius: 50px;
+    padding: 4px;
+    width: fit-content;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    padding: 8px 20px;
+    border-radius: 50px;
+    border: none;
+    background: transparent;
+    color: var(--ink-3);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .tab-btn:hover { color: var(--ink-2); }
+  .tab-btn.active {
+    background: var(--ink);
+    color: #F5F0E8;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(26,18,8,0.18);
+  }
+
+  /* Sections */
+  .section { display: none; }
+  .section.active { display: block; }
+
+  /* Tip box */
+  .tip-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--gold-light);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    font-size: 13.5px;
+    color: #5A4010;
+    line-height: 1.6;
+  }
+  .tip-box i {
+    color: var(--gold);
+    font-size: 17px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* Section label */
+  .section-label {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin: 28px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* Resource card */
+  .resource-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.2s, transform 0.2s, background 0.2s;
+  }
+  .resource-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-1px);
+    background: var(--bg-card-hover);
+  }
+  .card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .card-title {
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 5px;
+    line-height: 1.3;
+  }
+  .card-desc {
+    font-size: 13.5px;
+    color: var(--ink-2);
+    line-height: 1.65;
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 11px;
+    border-radius: 50px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .badge-green { background: #E2F0D6; color: #2C5A0E; border: 1px solid #C3DFA8; }
+  .badge-purple { background: var(--purple-light); color: var(--purple); border: 1px solid #C8C0F0; }
+  .badge-amber { background: var(--gold-light); color: #7A5C0A; border: 1px solid #E0CC80; }
+  .badge-teal { background: var(--teal-light); color: var(--teal); border: 1px solid #9FDACF; }
+  .badge-coral { background: var(--accent-light); color: #8C2A0A; border: 1px solid #F0BCA6; }
+
+  /* Tags */
+  .tag-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+  .tag {
+    font-size: 11px;
+    color: var(--ink-3);
+    background: rgba(90,70,40,0.07);
+    border-radius: 4px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+  }
+
+  /* Visit button */
+  .visit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    color: var(--ink-2);
+    text-decoration: none;
+    white-space: nowrap;
+    margin-top: 14px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.18s;
+    letter-spacing: 0.01em;
+  }
+  .visit-btn:hover {
+    background: var(--ink);
+    color: #F5F0E8;
+    border-color: var(--ink);
+  }
+  .visit-btn i { font-size: 13px; }
+
+  /* YouTube grid */
+  .yt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
+    margin-top: 8px;
+  }
+  .yt-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+    transition: all 0.2s;
+  }
+  .yt-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-1px);
+    background: var(--bg-card-hover);
+  }
+  .yt-name {
+    font-family: 'Fraunces', serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .yt-icon {
+    color: var(--accent);
+    font-size: 17px;
+  }
+  .yt-desc {
+    font-size: 12.5px;
+    color: var(--ink-2);
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+
+  /* Official highlight card */
+  .card-official {
+    border-color: var(--gold);
+    background: linear-gradient(135deg, #FFFCF0 0%, var(--bg-card) 100%);
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding: 40px 24px 36px; }
+    .hero-stats { gap: 20px; }
+    .tab-bar { width: 100%; }
+    .tab-btn { flex: 1; text-align: center; padding: 8px 10px; font-size: 12px; }
+    .card-header { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-eyebrow">All resources 100% free</div>
+  <h1>CAT Preparation<br><em>Resource Hub</em></h1>
+  <p class="hero-sub">Mock papers, previous year questions, study material, and top YouTube channels — everything curated in one place.</p>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-num">6</span>
+      <span class="stat-label">Mock platforms</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">30+</span>
+      <span class="stat-label">Years of PYQs</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">1,400+</span>
+      <span class="stat-label">Free videos</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">₹0</span>
+      <span class="stat-label">Total cost</span>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+  <div class="tab-bar" role="tablist">
+    <button class="tab-btn active" onclick="showTab('mocks', this)" role="tab">Free Mock Papers</button>
+    <button class="tab-btn" onclick="showTab('pyq', this)" role="tab">Previous Year Papers</button>
+    <button class="tab-btn" onclick="showTab('study', this)" role="tab">Free Study Material</button>
+    <button class="tab-btn" onclick="showTab('youtube', this)" role="tab">YouTube Channels</button>
+  </div>
+
+  <!-- MOCKS -->
+  <div id="mocks" class="section active">
+    <div class="tip-box">
+      <i class="ti ti-bulb" aria-hidden="true"></i>
+      Start here — take 1 full mock first to benchmark yourself. Don't study before this diagnostic attempt.
+    </div>
+    <div class="section-label">Top picks — full-length free mocks</div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Cracku</p>
+          <p class="card-desc">Made by 5-time CAT 100 percentiler Maruti Sir. Closest to actual CAT difficulty. Also gives All-India Rank and percentile estimate.</p>
+        </div>
+        <span class="badge badge-green"><i class="ti ti-gift" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>3 Free Mocks</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">VARC + DILR + QA</span>
+        <span class="tag">Video solutions</span>
+        <span class="tag">AIR + Percentile</span>
+        <span class="tag">Daily targets (free)</span>
+      </div>
+      <a class="visit-btn" href="https://cracku.in/cat-mock-test" target="_blank">Visit cracku.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Career Launcher</p>
+          <p class="card-desc">Widely regarded as closest replica of actual CAT. Includes actual 2024 & 2025 slot papers in test format. Used by 30,000+ students.</p>
+        </div>
+        <span class="badge badge-green"><i class="ti ti-gift" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>2+ Free Mocks</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">3 actual CAT slot papers</span>
+        <span class="tag">80+ sectional tests</span>
+        <span class="tag">AI benchmarking</span>
+      </div>
+      <a class="visit-btn" href="https://www.careerlauncher.com/cat-mba/freecatmock/" target="_blank">Visit careerlauncher.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">TestFunda</p>
+          <p class="card-desc">Replicates real CAT computer-based interface including navigation, question palette and 40-min section timers. Previous year papers in mock format too.</p>
+        </div>
+        <span class="badge badge-green"><i class="ti ti-gift" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>2 Free Mocks</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">PYQs in mock format</span>
+        <span class="tag">CBT interface replica</span>
+      </div>
+      <a class="visit-btn" href="https://testfunda.com" target="_blank">Visit testfunda.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Mindworkzz (Arun Sharma)</p>
+          <p class="card-desc">CAT Experience Test Series by legendary author Arun Sharma. 10 full mocks, 2 hrs each, closely mirrors actual CAT.</p>
+        </div>
+        <span class="badge badge-purple">Sectional + Topic-wise</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">Basic → Advanced levels</span>
+        <span class="tag">15–30 Qs per level</span>
+      </div>
+      <a class="visit-btn" href="https://mindworkzz.in/free-cat-mock-test/" target="_blank">Visit mindworkzz.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Mockat</p>
+          <p class="card-desc">By IIM Lucknow grads (99.9+ percentilers). Quality questions with strategic insights.</p>
+        </div>
+        <span class="badge badge-teal">Full-Length Free</span>
+      </div>
+      <a class="visit-btn" href="https://mockat.com/cat-mock-test-free-2025" target="_blank">Visit mockat.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Oswaal360</p>
+          <p class="card-desc">Free full-length and sectional mocks with performance analysis and previous year solved papers.</p>
+        </div>
+        <span class="badge badge-teal">Free Mocks + PYQs</span>
+      </div>
+      <a class="visit-btn" href="https://www.oswaal360.com" target="_blank">Visit oswaal360.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <!-- PYQ -->
+  <div id="pyq" class="section">
+    <div class="tip-box">
+      <i class="ti ti-clock" aria-hidden="true"></i>
+      Official IIM papers are the gold standard. Attempt each slot as a timed mock — 2 hours, no breaks, no phone.
+    </div>
+    <div class="section-label">Official source</div>
+
+    <div class="resource-card card-official">
+      <div class="card-header">
+        <div>
+          <p class="card-title">IIM Official Website — iimcat.ac.in</p>
+          <p class="card-desc">Past question papers released by IIM directly. Most authentic source available.</p>
+        </div>
+        <span class="badge badge-amber"><i class="ti ti-star" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>100% Official</span>
+      </div>
+      <a class="visit-btn" href="https://iimcat.ac.in" target="_blank">Visit iimcat.ac.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="section-label">Year-wise paper archives (all slots, with solutions)</div>
+
+    <div class="resource-card">
+      <p class="card-title">Quantifiers</p>
+      <p class="card-desc">CAT papers from 1991 to 2024, slot-wise with detailed solutions. Most comprehensive archive available.</p>
+      <div class="tag-row">
+        <span class="tag">2024</span><span class="tag">2023</span><span class="tag">2022</span><span class="tag">2021</span><span class="tag">2020</span><span class="tag">2019</span><span class="tag">2018</span><span class="tag">...back to 1991</span>
+      </div>
+      <a class="visit-btn" href="https://quantifiers.in/cat-previous-year-papers/" target="_blank">Visit quantifiers.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">Toprankers</p>
+      <p class="card-desc">Free direct PDF links for all slots from 2018 to 2025, section-wise and topic-wise practice sets included.</p>
+      <div class="tag-row">
+        <span class="tag">Direct PDF downloads</span><span class="tag">Section-wise sets</span>
+      </div>
+      <a class="visit-btn" href="https://www.toprankers.com/cat-previous-year-papers" target="_blank">Visit toprankers.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">Shiksha.com</p>
+      <p class="card-desc">CAT 2017 to 2025 papers, all three slots each year, as free PDF downloads.</p>
+      <div class="tag-row">
+        <span class="tag">2017–2025</span><span class="tag">3 slots per year</span>
+      </div>
+      <a class="visit-btn" href="https://www.shiksha.com/mba/articles/cat-previous-year-papers-blogId-20845" target="_blank">Visit shiksha.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">Fundamakers</p>
+      <p class="card-desc">All slots from 2018–2024 with solutions. CAT 2024, 2023, 2022, 2021, 2020, 2019, 2018 available.</p>
+      <a class="visit-btn" href="https://fundamakers.com/cat-previous-year-papers/" target="_blank">Visit fundamakers.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">MBAUniverse</p>
+      <p class="card-desc">Attempt PYQs in interactive test format (free registration required). Covers CAT 2024 and older papers.</p>
+      <a class="visit-btn" href="https://www.mbauniverse.com/cat/previous-question-papers" target="_blank">Visit mbauniverse.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <!-- STUDY -->
+  <div id="study" class="section">
+    <div class="tip-box">
+      <i class="ti ti-school" aria-hidden="true"></i>
+      No coaching needed if you use these smartly. Cover all 3 sections: VARC, DILR, and Quant.
+    </div>
+    <div class="section-label">All-in-one free prep platforms</div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Cracku — Free Study Material</p>
+          <p class="card-desc">Formula PDFs, concept videos, 5,000+ CAT-level questions, daily practice targets (3 free tests every weekday), and sectional revision videos. By IIM alumni.</p>
+        </div>
+        <span class="badge badge-green"><i class="ti ti-crown" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>Most Comprehensive</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">Quant formula PDFs</span><span class="tag">DILR practice sets</span><span class="tag">VARC passages</span><span class="tag">Video solutions</span>
+      </div>
+      <a class="visit-btn" href="https://cracku.in/free-cat-preparation" target="_blank">Visit cracku.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Rodha Education — Free Study Hub</p>
+          <p class="card-desc">1,400+ YouTube videos from basics to advanced. Free Telegram group with daily updates. Full VARC, DILR, Quant coverage. In CAT 2024, 30+ students scored 99.5+ using Rodha's free content.</p>
+        </div>
+        <span class="badge badge-purple">1400+ Videos Free</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">Starts from zero</span><span class="tag">Telegram group</span><span class="tag">Free mocks included</span>
+      </div>
+      <a class="visit-btn" href="https://www.rodha.co.in/blog/free-cat-2026-preparation-study-material" target="_blank">Visit rodha.co.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <div class="card-header">
+        <div>
+          <p class="card-title">Quantifiers — Free Resources</p>
+          <p class="card-desc">Quant formula e-book, DILR book with 400+ sets, geometry shortcuts, 7-month study plan, free mocks, and most important questions list — all free.</p>
+        </div>
+        <span class="badge badge-amber"><i class="ti ti-arrow-down" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>Must-Download</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">400+ DILR sets</span><span class="tag">Geometry shortcuts</span><span class="tag">100-day challenge</span>
+      </div>
+      <a class="visit-btn" href="https://quantifiers.in" target="_blank">Visit quantifiers.in <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">HitBullseye</p>
+      <p class="card-desc">Section-wise free study material, eBooks, question banks, and practice tests covering the full syllabus.</p>
+      <a class="visit-btn" href="https://mba.hitbullseye.com/CAT-Study-Material.php" target="_blank">Visit hitbullseye.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">InsideIIM</p>
+      <p class="card-desc">Strategy guides and reading lists by IIM students and alumni who scored 99+ percentile. A VA-RC reading list by a 99+ percentiler in Reading Comprehension is especially valuable.</p>
+      <a class="visit-btn" href="https://insideiim.com/best-resources-cat-exam-preparation" target="_blank">Visit insideiim.com <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="resource-card">
+      <p class="card-title">Khan Academy (Quant basics)</p>
+      <p class="card-desc">World-class free math concept videos from basics to advanced. Ideal if your Quant foundation needs building — covers all arithmetic, algebra, and geometry topics.</p>
+      <a class="visit-btn" href="https://www.khanacademy.org" target="_blank">Visit khanacademy.org <i class="ti ti-external-link" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <!-- YOUTUBE -->
+  <div id="youtube" class="section">
+    <div class="tip-box">
+      <i class="ti ti-antenna-bars-5" aria-hidden="true"></i>
+      Pick 1–2 channels per section and stay consistent. Don't hop between too many creators.
+    </div>
+    <div class="yt-grid">
+      <div class="yt-card">
+        <p class="yt-name"><i class="ti ti-brand-youtube yt-icon" aria-hidden="true"></i>Rodha</p>
+        <p class="yt-desc">All-sections. Best for concept videos from scratch to advanced. 1,400+ videos. Go-to channel for most toppers.</p>
+        <div class="tag-row"><span class="tag">VARC + DILR + QA</span></div>
+      </div>
+      <div class="yt-card">
+        <p class="yt-name"><i class="ti ti-brand-youtube yt-icon" aria-hidden="true"></i>Cracku</p>
+        <p class="yt-desc">Shortcuts, tricks, VARC analysis, mock reviews. Great for strategy and formula revision.</p>
+        <div class="tag-row"><span class="tag">All sections</span><span class="tag">Strategy</span></div>
+      </div>
+      <div class="yt-card">
+        <p class="yt-name"><i class="ti ti-brand-youtube yt-icon" aria-hidden="true"></i>Shlok Bhagwat</p>
+        <p class="yt-desc">Best for VARC — reading strategies, RC approach, para-jumbles. Highly recommended by toppers.</p>
+        <div class="tag-row"><span class="tag">VARC specialist</span></div>
+      </div>
+      <div class="yt-card">
+        <p class="yt-name"><i class="ti ti-brand-youtube yt-icon" aria-hidden="true"></i>Anantha Chajjer</p>
+        <p class="yt-desc">Strong for Quant. Clear concept explanations with structured approaches.</p>
+        <div class="tag-row"><span class="tag">Quant</span></div>
+      </div>
+      <div class="yt-card">
+        <p class="yt-name"><i class="ti ti-brand-youtube yt-icon" aria-hidden="true"></i>The IIM Guy</p>
+        <p class="yt-desc">IIM grads sharing strategy, GDPI prep, and CAT approach. Good for overall MBA journey context.</p>
+        <div class="tag-row"><span class="tag">Strategy + GD-PI</span></div>
+      </div>
+      <div class="yt-card">
+        <p class="yt-name"><i class="ti ti-brand-youtube yt-icon" aria-hidden="true"></i>Khan Academy</p>
+        <p class="yt-desc">Use only for building Quant fundamentals from scratch (arithmetic, geometry, algebra).</p>
+        <div class="tag-row"><span class="tag">Quant basics</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
